@@ -4,6 +4,7 @@ version = "0.1.0"
 description = "A risk-gated, event-driven paper-trading desk: market simulator, strategies, order gateway with pre-trade risk, exchange simulator, reconciliation and post-trade analysis."
 readme = "README.md"
 license = "MIT"
+authors = [{ name = "Takshil" }]
 requires-python = ">=3.12,<3.13"
 dependencies = [
     "alembic==1.20.1",
@@ -20,6 +21,9 @@ dependencies = [
     "uvicorn==0.56.0",
     "uvloop==0.24.0",
 ]
+
+[project.urls]
+Repository = "https://github.com/Takshil-Kunadia/paper-trading-desk"
 
 [dependency-groups]
 dev = [

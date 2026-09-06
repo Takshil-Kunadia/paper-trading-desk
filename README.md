@@ -1,5 +1,7 @@
 # paper-trading-desk
 
+[![ci](https://github.com/Takshil-Kunadia/paper-trading-desk/actions/workflows/ci.yml/badge.svg)](https://github.com/Takshil-Kunadia/paper-trading-desk/actions/workflows/ci.yml)
+
 A risk-gated paper-trading desk: a small, event-driven trading stack run the way a prop desk runs
 strategies against a live market, except the market is simulated. Two strategies trade four
 fictional instruments; every order passes pre-trade risk checks; an intraday drawdown kill
@@ -278,7 +280,7 @@ a 262 ms median.
 
 ## About the author
 
-_Placeholder for the owner to fill in._
+Built by [Takshil](https://github.com/Takshil-Kunadia).
 
 ## License
 
